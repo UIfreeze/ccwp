@@ -1,0 +1,9 @@
+# Source footage and large intermediates (re-creatable from the scripts)
+raw footage/
+work/*.mkv
+work/*.wav
+work/*.onnx
+work/*.png
+work/*.jpg
+work/*.log
+work/list1.txt
